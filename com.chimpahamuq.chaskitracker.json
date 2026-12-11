@@ -18,5 +18,18 @@
       "store_url": null
     }
   },
-  "force_update_message": "Hay una nueva versión disponible con mejoras importantes. Actualiza para continuar."
+  "messages": {
+    "suggested_update": {
+      "es": {
+        "title": "Nueva versión disponible",
+        "message": "Hay una nueva versión de ChaskiTracker disponible. Actualiza para obtener las últimas mejoras."
+      }
+    },
+    "required_update": {
+      "es": {
+        "title": "Actualización necesaria",
+        "message": "Esta versión de ChaskiTracker ya no recibe soporte. Actualiza la aplicación para continuar."
+      }
+    }
+  }
 }
