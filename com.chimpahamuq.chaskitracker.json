@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
   "app_id": "com.chimpahamuq.chaskitracker",
-  "updated_at": "2026-12-11T12:00:00Z",
+  "updated_at": "2026-12-11T15:30:00Z",
   "channels": {
     "gms": {
       "latest_version": "0.1.0",
+      "latest_version_code": 1,
       "min_supported_version": "0.1.0",
-      "store_url": "https://play.google.com/store/apps/details?id=com.chimpahamuq.chaskitracker"
+      "min_supported_version_code": 1,
+      "store_url": null
     },
     "huawei": {
       "latest_version": "0.1.0",
+      "latest_version_code": 1,
       "min_supported_version": "0.1.0",
-      "store_url": "https://appgallery.huawei.com/app/CXXXXXXXX"
+      "min_supported_version_code": 1,
+      "store_url": null
     }
   },
-  "forceUpdateMessage": "Hay una nueva versión disponible con mejoras importantes. Actualiza para continuar."
+  "force_update_message": "Hay una nueva versión disponible con mejoras importantes. Actualiza para continuar."
 }
