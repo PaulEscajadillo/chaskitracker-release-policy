@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "app_id": "com.chimpahamuq.chaskitracker",
+  "updated_at": "2026-12-11T12:00:00Z",
+  "channels": {
+    "gms": {
+      "latest_version": "0.1.0",
+      "min_supported_version": "0.1.0",
+      "store_url": "https://play.google.com/store/apps/details?id=com.chimpahamuq.chaskitracker"
+    },
+    "huawei": {
+      "latest_version": "0.1.0",
+      "min_supported_version": "0.1.0",
+      "store_url": "https://appgallery.huawei.com/app/CXXXXXXXX"
+    }
+  },
+  "forceUpdateMessage": "Hay una nueva versión disponible con mejoras importantes. Actualiza para continuar."
+}
